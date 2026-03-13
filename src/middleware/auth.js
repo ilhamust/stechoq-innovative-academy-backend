@@ -1,6 +1,8 @@
 // src/middleware/auth.js - ES6 Modules
-import { User } from '../models/index.js';
+// import { User } from '../models/index.js';
 import Helpers from '../utils/helpers.js';
+import db from '../models/index.js';
+const { User } = db;
 class AuthMiddleware {
     static async authenticate(req, res, next) {
         try {
