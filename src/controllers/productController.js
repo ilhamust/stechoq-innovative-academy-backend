@@ -1,5 +1,7 @@
-import { Product } from '../models/index.js';
+// import { Product } from '../models/index.js';
 import { Op } from 'sequelize';
+import db from '../models/index.js';
+const { Product } = db;
 class ProductController {
     // GET /api/products - Get all products
     static async getAll(req, res, next) {
