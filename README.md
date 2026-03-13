@@ -9,7 +9,6 @@ Backend API CRUD Auth merupakan pembelajaran saya di bootcamp profesional develo
 - [Project Structure](#project-structure)
 - [Prasyarat](#prasyarat)
 - [Instalasi](#instalasi)
-- [Konfigurasi](#konfigurasi)
 - [Jalankan Project](#jalankan-project)
 - [Database](#database)
 - [API Endpoints](#api-endpoints)
@@ -83,35 +82,12 @@ npm install
 npm install -D nodemon sequelize-cli
 ```
 
-## ⚙️ Konfigurasi
-
-### File `.env`
-Buat file `.env` di root project (contoh):
-
-```
-NODE_ENV=development
-PORT=3000
-
-# Database
-DB_HOST=localhost
-DB_PORT=5432
-DB_NAME=stechoq_academy_dev
-DB_USER=postgres
-DB_PASSWORD=your_password
-
-# JWT
-JWT_SECRET=your_jwt_secret_key_here
-JWT_EXPIRY=7d
-```
-
-**Catatan**: `.env` file tidak disertakan di repository untuk keamanan.
-
 ## 🗄️ Database
 
 ### Membuat Database
 
 ```sql
-CREATE DATABASE stechoq_academy_dev;
+CREATE DATABASE auth_crud
 ```
 
 ### Menjalankan Migrations
