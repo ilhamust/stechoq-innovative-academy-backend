@@ -1,7 +1,9 @@
 // src/controllers/authController.js - ES6 Modules
-import { User } from '../models/index.js';
+// import { User } from '../models/index.js';
 import Helpers from '../utils/helpers.js';
 import { Op } from 'sequelize';
+import db from '../models/index.js';
+const { User } = db;
 class AuthController {
     // Register user baru
     static async register(req, res, next) {
